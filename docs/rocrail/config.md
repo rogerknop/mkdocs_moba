@@ -41,8 +41,18 @@ Die Virtuelle Zentrale kann gelöscht werden.
         * Änderungen werden direkt ausgeführt
         * Links muss kleiner als rechts sein
         * Zum Start etwa gleich einstellen und dann rumspielen
-  
-### Roco Weichen Polarisierung
+
+### Kaufen
+
+* Neuware auf besserepreise.com
+* Gebraucht scheint eBay mehr zu haben als eBay Kleinanzeigen
+
+### Roco Weichen Polarisierung verbessert! - ohne Bettung
+
+Die Nummern am Besten auf der Roco Seite raussuchen.
+Letzter Stand 18.12.26 => 42442 (links) und 42443 (rechts)
+
+### Roco Weichen Polarisierung - mit Bettung
 
 Die Artikelnummern der neuen Weichen:
 42534/42535
@@ -57,8 +67,11 @@ Bei RocoLine Weichen mit Bettung gibt es ja mittlerweile auch verschiedene Versi
 
 Lange Rede kurzer Sinn: So wie ich es gelesen habe, entspricht der Oberbau der vereinfachten Weichen mit Bettung 42538/42539 ohne Polarisierung den Weichen ohne Bettung, außer dass die Stellschwelle kürzer ist. Die Stellschwellen gibt es aber von Roco als Ersatzteil. Diese Weichen gibt es oft sehr günstig gebraucht oder eben in Gleissets. Da lohnt sich also ggf. ein Umbau der Weichen mit Bettung und der Installation eines Servoantriebs, allerdings muss man dann eben zusätzlich das Problem mit der Polarisierung lösen.
 
-
 https://www.besserepreise.com/index.php?page=productDetails&productNo=42534-roc&portal=geizhals&open_woher=geizhals.net&emid=696e815f3fe981a07c040f47
+
+## Loks
+
+* BR80 - eBay mit Umbau???
 
 ## Anschluss Hallsensor
 

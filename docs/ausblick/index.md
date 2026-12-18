@@ -1,23 +1,23 @@
 # ToDo
 
 ## Next Steps
-* Router einrichten für Subnetz 192.168.10.* mit statischer IP 192.168.1.10 und DHCP nur für Subnetz
-* Z21 verbinden mit neuem Router mit neuer statischer IP 192.168.10.10
-* Moba Raspi
-* Backup alte Konfig
+* [x] Router einrichten für Subnetz 192.168.10.* mit statischer IP 192.168.1.10 und DHCP nur für Subnetz
+* [x] Z21 verbinden mit neuem Router mit neuer statischer IP 192.168.10.10
+* [x] Moba Raspi
+* [x] Backup alte Konfig
     * Update neues Betriebssystem
     * Neue rocrail Server Software
     * Backup einspielen
-* Laptop - Rocrail View installieren und mit Server verbinden
+* [x] Laptop - Rocrail View installieren und mit Server verbinden
 * Tests mit Pico2W Einbindung in Rocrail mit Servo und Hall Sensor
 
 ## NEW Version Ideen
 * Test siehe WIO weiter unten
 * Z21 Zentrale verwenden
-* Verkauf N Größen
 * Kauf H0 Größen
-* OFFEN: Evtl. doch ohne Bettung
-* Steuerung (Weichen, Rückmelder, Licht) ausschließlich über ESPs - Kommunikation ohne Z21 direkt mit Rocrai über WIO (ohne GCA)
+* Ohne Bettung
+* MCP Server für Claude erstellen für Konfiguration Rocrail und Steuerung
+* Steuerung (Weichen, Rückmelder, Licht) ausschließlich über ESPs - Kommunikation ohne Z21 direkt mit Rocrail über WIO (ohne GCA)
   * Servos https://wiki.rocrail.net/doku.php?id=wio:firststeps-de#servos_einrichten
 * Weiche mit Server und nur ein senkrechter Draht und 3D Halter: https://www.youtube.com/watch?v=5oHPHPeYi9c
 * Platine für 16 Servos am ESP32: PCA9685
