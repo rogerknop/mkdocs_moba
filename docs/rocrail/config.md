@@ -72,6 +72,23 @@ https://www.besserepreise.com/index.php?page=productDetails&productNo=42534-roc&
 ## Loks
 
 * BR80 - eBay mit Umbau???
+* BR89
+* E69
+  * Fleischmann 430073
+  * Brawa 0224
+  * Brawa 43080
+  * Roco 7510075 (digital mit Sound) 155
+  * Roco 4128A
+  * Roco 43400
+* E71 - eBay mit Umbau (Decoder ESU 58813 LokSound 5 micro mit Einzellitzen): https://www.youtube.com/watch?v=ytpv3_e1S_w
+* BR111
+
+Soundprogrammierung mit ESU LokProgrammer (das Gerät, z. B. Art.-Nr. 53451)
+
+## Decoder
+
+* ESU 58813 LokSound 5 micro mit Einzellitzen (mit Sound)
+* ESU 59820 LokPilot 5 micro 
 
 ## Anschluss Hallsensor
 
